@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#eef3ef" />
+    <meta name="description" content="Découvrez le profil, la formation, les activités et les compétences de Léandri Brisbois." />
+    <title>Léandri Brisbois — CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <header class="topbar">
+      <a class="brand" href="#accueil" aria-label="Léandri Brisbois, accueil"><span class="brand-mark">LB</span><span class="brand-name">Léandri Brisbois</span></a>
+      <div class="language-picker" role="group" aria-label="Choisir la langue">
+        <button type="button" class="language-button is-active" data-language="fr" aria-pressed="true">FR</button>
+        <button type="button" class="language-button" data-language="en" aria-pressed="false">EN</button>
+        <button type="button" class="language-button" data-language="nl" aria-pressed="false">NL</button>
+      </div>
+    </header>
+
+    <main id="contenu" class="page-wrap">
+      <section class="hero" id="accueil" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span><span id="hero-role">Étudiant en automatisation</span></p>
+          <h1 id="hero-title">Léandri <span>Brisbois</span></h1>
+          <p class="hero-intro" id="hero-intro">Curieux de nature, motivé par la technique et le travail en équipe, je construis mon parcours autour de l’automatisation et des projets concrets.</p>
+          <div class="hero-tags" id="hero-tags" aria-label="Qualités principales"></div>
+        </div>
+        <aside class="identity-card" id="identity-card" aria-label="En bref">
+          <div class="orbit profile-photo-frame"><img src="profile.jpg" width="1448" height="1086" alt="Portrait de Léandri Brisbois" decoding="async" /><i></i><b></b></div>
+          <p class="card-kicker" id="card-kicker">En bref</p>
+          <h2 id="card-study">Bachelier en automatisation</h2>
+          <p class="card-school">Haute École EPHEC</p>
+          <div class="card-divider"></div>
+          <div class="card-meta"><span id="card-location-label">Lieu</span><strong id="card-location">Belgique</strong></div>
+          <div class="card-meta"><span id="card-status-label">Statut</span><strong id="card-status">En cours</strong></div>
+        </aside>
+        <div class="hero-foot"><span>CV · 2026</span><span id="hero-foot-note">Un parcours en construction</span></div>
+      </section>
+
+      <section class="explorer" id="explorer-section" aria-label="CV en sections">
+        <div class="section-intro">
+          <span class="section-overline" id="explore-label">Explorer</span>
+          <h2 id="explore-title">Mon parcours,<br /><em>en quelques étapes.</em></h2>
+          <p id="explore-help">Choisis une rubrique pour découvrir les informations.</p>
+        </div>
+        <div class="content-area">
+          <div class="tabs" role="tablist" aria-label="Sections du CV" id="tabs">
+            <button type="button" role="tab" id="tab-profile" aria-controls="resume-panel" aria-selected="true" tabindex="0" data-tab="profile"><span data-tab-label="profile">Profil</span><span class="tab-indicator" aria-hidden="true">↗</span></button>
+            <button type="button" role="tab" id="tab-education" aria-controls="resume-panel" aria-selected="false" tabindex="-1" data-tab="education"><span data-tab-label="education">Formation</span><span class="tab-indicator" aria-hidden="true">↗</span></button>
+            <button type="button" role="tab" id="tab-activities" aria-controls="resume-panel" aria-selected="false" tabindex="-1" data-tab="activities"><span data-tab-label="activities">Activités</span><span class="tab-indicator" aria-hidden="true">↗</span></button>
+            <button type="button" role="tab" id="tab-skills" aria-controls="resume-panel" aria-selected="false" tabindex="-1" data-tab="skills"><span data-tab-label="skills">Compétences</span><span class="tab-indicator" aria-hidden="true">↗</span></button>
+          </div>
+          <section class="panel" id="resume-panel" role="tabpanel" aria-labelledby="tab-profile" tabindex="0">
+            <div class="panel-topline"><span id="panel-kicker">Profil</span><span class="panel-decoration" aria-hidden="true">LB.</span></div>
+            <div id="panel-content" class="panel-content"></div>
+          </section>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <a class="brand footer-brand" href="#accueil"><span class="brand-mark">LB</span><span class="brand-name">Léandri Brisbois</span></a>
+        <p id="footer-note">Merci pour votre visite.</p>
+        <nav class="footer-contact" id="footer-contact" aria-label="Me contacter">
+          <strong id="footer-contact-title">Me contacter</strong>
+          <a href="tel:+32478120251"><span id="footer-phone-label">Téléphone</span><b>+32 478 12 02 51</b></a>
+          <a href="mailto:leandri.brisbois@gmail.com"><span id="footer-email-label">E-mail</span><b>leandri.brisbois@gmail.com</b></a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Rue%20des%20v%C3%A9t%C3%A9rinaires%2041%2C%201070" target="_blank" rel="noopener noreferrer"><span id="footer-address-label">Adresse</span><b>Rue des vétérinaires 41, 1070</b></a>
+        </nav>
+        <span>© 2026</span>
+      </footer>
+    </main>
+  </body>
+</html>
